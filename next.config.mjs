@@ -31,8 +31,6 @@ const config = withPWA({
   },
 });
 
-const withPWA = nextPWA ({
 
-});
 
 export default config;
